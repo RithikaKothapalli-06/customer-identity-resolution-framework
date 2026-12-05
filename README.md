@@ -38,9 +38,11 @@ The key technical challenges included:
 
 ## System Architecture
 
-The following diagram represents a high-level reconstruction of the project architecture based on the implemented components.
+The following diagrams provide an overview of the system architecture, identity resolution workflow, and matching methodology.
 
-![System Architecture](diagrams/system-architecture.md)
+- [System Architecture](diagrams/system-architecture.md)
+- [Identity Resolution Workflow](diagrams/identity-resolution-workflow.md)
+- [Matching Methodology](diagrams/matching-methodology.md)
 
 ## Technical Methodology
 
